@@ -50,3 +50,10 @@ Open [the React Shared State app](https://users.metropolia.fi/~helenaph/context/
 This app allows logged-in users to upload media files with a title and description.
 
 Open [the React File Upload app](https://users.metropolia.fi/~helenaph/upload/) to view it in the browser.
+
+## React Tailwind – Published App
+
+This app uses Tailwind CSS and includes media modification,
+deletion and likes functionality.
+
+Open [the React Tailwind app](https://users.metropolia.fi/~helenaph/tailwind/) to view it in the browser.
